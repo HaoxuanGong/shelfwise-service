@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "id": "granola-bars",
+      "name": "Granola bars",
+      "category": "snacks",
+      "price_cents": 699,
+      "stock": 14,
+      "tags": ["snack"],
+      "is_active": true
+    }
+  ]
+}
